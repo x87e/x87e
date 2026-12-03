@@ -4,8 +4,9 @@
 - Dump locally or stream to stdout. Standalone tool, written in Golang.
 - https://github.com/x87e/websrc
   
+## Prelude - Local Model Runner
+- Run and manage local AI models on Windows with custom profiles and settings for each model. Easily connect your models to your preferred agent/harness and broadcast models on your local network.
+- https://github.com/x87e/Prelude
 
-## Scripts 
-- Create New HTML/CSS Menus - Adding "Create New" templates for HTML and CSS to the "New" context menu
-- https://github.com/x87e/Context-Menu-Modifier-for-HTML-CSS
+
 
